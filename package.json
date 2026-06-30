@@ -1,0 +1,13 @@
+{
+  "name": "c25-hellobot",
+  "version": "1.0.0",
+  "description": "Простой Telegram-бот с случайными приветствиями",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
